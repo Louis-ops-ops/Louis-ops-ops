@@ -1,7 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 160" width="420" height="160" role="img" aria-label="BUD-J — App mobile · Design + dev">
 <style>
-  .sweep{stroke-dasharray:14 86;animation:sweep 6s linear infinite;animation-delay:1.6s}
-  @keyframes sweep{from{stroke-dashoffset:0}to{stroke-dashoffset:-100}}
   .arrow{animation:nudge 1.8s ease-in-out infinite}
   @keyframes nudge{0%,100%{transform:translate(0,0)}50%{transform:translate(4px,-4px)}}
   .st{animation:blink 1.6s ease-in-out infinite}
@@ -11,7 +9,6 @@
 </style>
 <g class="c">
 <rect x=".5" y=".5" width="419" height="159" rx="12" fill="#0a0c0b" stroke="#e8ece6" stroke-opacity=".14"/>
-<rect class="sweep" x=".5" y=".5" width="419" height="159" rx="12" fill="none" stroke="#c8ff2e" stroke-width="2" pathLength="100"/>
 <text x="24" y="38" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="3" fill="#c8ff2e">03</text>
 <g font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2" text-anchor="end">
   <circle class="" cx="318" cy="34" r="4" fill="#7d877f"/>
