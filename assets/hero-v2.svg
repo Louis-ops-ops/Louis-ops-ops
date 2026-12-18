@@ -1,7 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Louis Fried — Product Designer UI/UX, Bordeaux">
 <style>
-  .grid{animation:gridmove 6s linear infinite}
-  @keyframes gridmove{from{transform:translateY(0)}to{transform:translateY(40px)}}
   .bracket{animation:pulse 2.4s ease-in-out infinite}
   @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
   .gm{animation:gm 4s steps(1) infinite}
